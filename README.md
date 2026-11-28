@@ -62,7 +62,7 @@ The performance of four machine learning models was evaluated across three exper
 Overall, XGBoost and Neural Network demonstrated the strongest performance across the evaluated cases.
 
 
-**NOTE: cases are defined based on features selected for the model building and evaluation.**
+**NOTE: cases are defined based on features selected for the model building and evaluation. CHECK Bean Data in Files**
 
 
 ## Tech Stack   
