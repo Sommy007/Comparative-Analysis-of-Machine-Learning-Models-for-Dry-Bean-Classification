@@ -29,10 +29,9 @@ The project follows a structured machine learning workflow:
 - Data Preprocessing   
 - Exploratory Data Analysis (EDA)    
 - Feature Engineering    
-- Feature Analysis and Selection   
-- Model Selection   
-- Hyperparameter Tuning   
+- Feature Analysis and Selection     
 - Model Evaluation
+- Model Selection
 
 ## Key Findings  
 * Permutation feature importance analysis reveals substantial differences in the contributions of the 16 morphological and geometric features. Roundness emerged as the most influential feature, with a mean decrease in balanced accuracy of approximately 0.074, followed by ShapeFactor4 at 0.035. Perimeter, Solidity, Compactness, and ShapeFactor3 also showed positive contributions, although considerably smaller. In contrast, Area, ConvexArea, MinorAxisLength, ShapeFactor2, EquivDiameter, and AspectRatio exhibited importance values close to zero or slightly negative, indicating limited individual contributions to predictive performance. These findings suggest that the features contribute unequally to classification and provide a basis for further investigation through feature selection and dimensionality reduction. However, feature importance is model-dependent and does not necessarily imply that low-importance features are redundant.
